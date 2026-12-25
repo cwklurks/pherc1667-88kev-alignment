@@ -1,0 +1,43 @@
+20240304141531 row 201 column 2208: mesh was off by 123 um, match with the 53 keV scan 0.02 -> 0.70
+20240304141531 row 577 column 2398: mesh was off by 78 um, match with the 53 keV scan -0.09 -> 0.77
+20240304144031 row 195 column 1109: mesh was off by 25 um, match with the 53 keV scan -0.01 -> 0.76
+20240304144031 row 585 column 3378: mesh was off by 147 um, match with the 53 keV scan -0.07 -> 0.69
+20240304161941 row 192 column 1677: mesh was off by 59 um, match with the 53 keV scan -0.12 -> 0.62
+20240304161941 row 577 column 611: mesh was off by 60 um, match with the 53 keV scan -0.20 -> 0.80
+20240304161941 row 963 column 2027: mesh was off by 145 um, match with the 53 keV scan -0.04 -> 0.74
+20251206103305 row 202 column 295: mesh was off by 116 um, match with the 53 keV scan -0.01 -> 0.76
+20251206103305 row 554 column 203: mesh was off by 101 um, match with the 53 keV scan -0.01 -> 0.75
+20251208130119 row 183 column 786: mesh was off by 41 um, match with the 53 keV scan 0.05 -> 0.66
+20251208130119 row 520 column 929: mesh was off by 43 um, match with the 53 keV scan 0.10 -> 0.77
+20251208130119 row 858 column 433: mesh was off by 116 um, match with the 53 keV scan -0.01 -> 0.45
+20251212185248 row 184 column 351: mesh was off by 199 um, match with the 53 keV scan 0.00 -> 0.66
+20251212185248 row 870 column 1119: mesh was off by 126 um, match with the 53 keV scan -0.01 -> 0.53
+20251220020000 row 183 column 654: mesh was off by 17 um, match with the 53 keV scan 0.21 -> 0.68
+20251220020000 row 524 column 1125: mesh was off by 155 um, match with the 53 keV scan -0.05 -> 0.77
+20251220020000 row 864 column 539: mesh was off by 51 um, match with the 53 keV scan 0.08 -> 0.45
+20251223230000 row 182 column 149: mesh was off by 144 um, match with the 53 keV scan 0.04 -> 0.56
+20251223230000 row 858 column 1031: mesh was off by 34 um, match with the 53 keV scan 0.28 -> 0.58
+20260105050000 row 533 column 967: mesh was off by 10 um, match with the 53 keV scan 0.66 -> 0.73
+20260105050000 row 875 column 1106: mesh was off by 71 um, match with the 53 keV scan -0.10 -> 0.66
+20260108140509 row 212 column 270: mesh was off by 111 um, match with the 53 keV scan -0.03 -> 0.66
+20260108140509 row 562 column 291: mesh was off by 163 um, match with the 53 keV scan 0.04 -> 0.78
+20260110010000 row 175 column 780: mesh was off by 31 um, match with the 53 keV scan -0.13 -> 0.71
+20260110010000 row 499 column 1007: mesh was off by 32 um, match with the 53 keV scan 0.45 -> 0.80
+20260110010000 row 824 column 735: mesh was off by 66 um, match with the 53 keV scan 0.02 -> 0.42
+20260115160000 row 176 column 719: mesh was off by 32 um, match with the 53 keV scan -0.24 -> 0.79
+20260115160000 row 499 column 213: mesh was off by 185 um, match with the 53 keV scan -0.04 -> 0.75
+20260116230000 row 178 column 601: mesh was off by 61 um, match with the 53 keV scan 0.04 -> 0.70
+20260116230000 row 840 column 915: mesh was off by 64 um, match with the 53 keV scan -0.04 -> 0.53
+20260123230000 row 780 column 1030: mesh was off by 8 um, match with the 53 keV scan 0.43 -> 0.71
+20260128140000 row 805 column 313: mesh was off by 166 um, match with the 53 keV scan -0.11 -> 0.18
+20260130150000 row 174 column 632: mesh was off by 19 um, match with the 53 keV scan -0.03 -> -0.03
+20260205070000 row 166 column 569: mesh was off by 24 um, match with the 53 keV scan -0.01 -> 0.02
+20260612121456 row 189 column 15968: mesh was off by 66 um, match with the 53 keV scan -0.05 -> 0.56
+20260612121456 row 568 column 21214: mesh was off by 112 um, match with the 53 keV scan 0.13 -> 0.76
+20260612121456 row 948 column 13653: mesh was off by 57 um, match with the 53 keV scan -0.04 -> 0.60
+43 patches left out, less than 70% inside both masked scans
+37 patches on 18 meshes. Match, median: published -0.01, corrected 0.69. Better on 36, worse on 0
+  where the mesh was off by 0 to 40 um: 10 patches, 0.10 -> 0.71
+  where the mesh was off by 40 to 80 um: 12 patches, -0.04 -> 0.64
+  where the mesh was off by 80 to 400 um: 15 patches, -0.01 -> 0.70
+34 of them with papyrus

@@ -1,0 +1,62 @@
+{
+ "20240304144031 published": {
+  "way": "ink0",
+  "score": 0.349,
+  "shift_mm": [
+   0.23,
+   0.1
+  ],
+  "no_shift": 0.315,
+  "other_way": 0.075
+ },
+ "20240304144031 meshes": {
+  "way": "ink0",
+  "score": 0.726,
+  "shift_mm": [
+   0.04,
+   0.06
+  ],
+  "no_shift": 0.72,
+  "other_way": 0.037
+ },
+ "20240304161941 published": {
+  "way": "ink0",
+  "score": 0.376,
+  "shift_mm": [
+   -0.06,
+   0.14
+  ],
+  "no_shift": 0.368,
+  "other_way": 0.075
+ },
+ "20240304161941 meshes": {
+  "way": "ink0",
+  "score": 0.749,
+  "shift_mm": [
+   0.04,
+   0.04
+  ],
+  "no_shift": 0.746,
+  "other_way": -0.068
+ },
+ "20251208130119 published": {
+  "way": "ink0",
+  "score": 0.294,
+  "shift_mm": [
+   -0.14,
+   0.06
+  ],
+  "no_shift": 0.284,
+  "other_way": -0.045
+ },
+ "20251208130119 meshes": {
+  "way": "ink0",
+  "score": 0.731,
+  "shift_mm": [
+   0.0,
+   -0.02
+  ],
+  "no_shift": 0.731,
+  "other_way": -0.042
+ }
+}
