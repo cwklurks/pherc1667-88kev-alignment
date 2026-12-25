@@ -1,6 +1,10 @@
-# PHerc1667 (Scroll 4): corrected alignment of the 88 keV scan, and its 20 surfaces
+# PHerc1667 (Scroll 4): the 20 surfaces of the 88 keV scan, moved onto their sheets
 
 The published transform from the 88 keV scan (`20231107190228`, 3.24 µm) to the 53 keV scan (`20231117161658`, 7.91 µm) does not fit the scans. In 60 random places it was off by 0.08 mm in the middle case and by up to 0.2 mm. The 20 published surfaces for the 88 keV scan (`…-on-20231107190228-3.24um.tifxyz`) were moved there with it. So in most of the places we tested they do not follow their papyrus sheet in that scan.
+
+**The error in the transform was found before us.** [Paul-G2](https://github.com/Paul-G2/VesuviusScrollAlignment) described it in June 2024 and published a better transform for the same two scans. We only learned of it on December 25, after publishing this page. Ours was made separately with another method. The two agree to 5 µm in the middle case and 13 µm at most, and both fit the scans equally well. The data catalogue still has the old transform, and the 20 surfaces were placed with it.
+
+**What this adds:** the 20 surfaces in the right place, a measurement of what the error does to them and to the ink, and checks anyone can run.
 
 **This folder has** a corrected transform, the [20 corrected surfaces](https://huggingface.co/datasets/connaaa/PHerc1667-88keV-surfaces) (700 MB), the script that made them, and three checks anyone can run.
 
@@ -10,12 +14,12 @@ The published transform from the 88 keV scan (`20231107190228`, 3.24 µm) to the
 
 ## In short
 
-| | published | corrected |
-|---|---:|---:|
-| **Scan against scan.** Error in 60 random places, median | 77 µm | **8 µm** |
-| the largest error | 201 µm | **19 µm** |
-| **The surfaces.** Match with the 53 keV scan, median of 37 patches | −.01 | **.69** |
-| **The ink.** Match with the team's ink at three places where the error is large | .29&nbsp;to&nbsp;.38 | **.73&nbsp;to&nbsp;.75** |
+| | published | Paul-G2, 2024 | ours |
+|---|---:|---:|---:|
+| **Scan against scan.** Error in 60 random places, median | 77 µm | **8 µm** | **8 µm** |
+| the largest error | 201 µm | **18 µm** | **19 µm** |
+| **The surfaces.** Match with the 53 keV scan, median of 37 patches | −.01 | not measured | **.69** |
+| **The ink.** Match with the team's ink at three places where the error is large | .29&nbsp;to&nbsp;.38 | not measured | **.73&nbsp;to&nbsp;.75** |
 
 **Contents:** [Why it matters](#why-it-matters) · [Results](#results) · [Why the landmarks do not show it](#why-the-landmarks-do-not-show-it) · [Use](#use) · [Limits](#limits)
 
@@ -37,8 +41,9 @@ The published ink maps whose source scan is given do not use this scan, so they 
 |---|---:|---:|---:|
 | published transform, 60 cubes | 77 µm | 135 µm | 201 µm |
 | corrected transform, 59 cubes | **8 µm** | **11 µm** | **19 µm** |
+| Paul-G2's transform of June 2024, 58 cubes | **8 µm** | **12 µm** | **18 µm** |
 
-One voxel of the 53 keV scan is 7.9 µm, and the check moves in steps of one voxel. So the corrected median is one step. 58 of 59 cubes get closer. In the other one the published transform already fits, and the corrected one is off by one voxel. For one of the 60 cubes the script gives no result with the corrected transform, because too little of its surroundings lies inside the masked scan. Without that rule it matches at 0 µm. The logs are in `logs/`.
+One voxel of the 53 keV scan is 7.9 µm, and the check moves in steps of one voxel. So the corrected median is one step. 58 of 59 cubes get closer. In the other one the published transform already fits, and the corrected one is off by one voxel. For one of the 60 cubes the script gives no result with the corrected transform, because too little of its surroundings lies inside the masked scan. Without that rule it matches at 0 µm. Paul-G2's transform was measured afterwards in the same 60 cubes. In two of them the match was not clear enough to count. The logs are in `logs/`.
 
 ### The surfaces
 
@@ -93,8 +98,9 @@ python check_meshes.py PUBLISHED_FOLDER CORRECTED_FOLDER picture.png
 - The corrected surfaces keep every node of the published ones, also the few that lie outside the scan.
 - It is one affine matrix fitted to 45 matches of the two scans. It does not model bending.
 - It was fitted on matches between z 2112 and 9856 in the 53 keV scan, and checked between 1968 and 10288. The thin ends of the scroll beyond that are not checked.
+- The masked 88 keV scan that our checks read has four bands without data, up to 1.7 mm high (nerln, [villa #3146](https://github.com/ScrollPrize/villa/issues/3146)). The surfaces run through them. There, read the original scan instead.
 - Correcting the alignment does not correct the tracing. Where a surface was on the wrong layer in the 53 keV scan, it still is.
 
 ## Credits
 
-Scans, transforms, surfaces and ink maps: Vesuvius Challenge open data, CC BY-NC 4.0. Ink reader: argus-v3-rot (sgoutteb), MIT. The corrected surfaces are derived from them and carry the same licence. The code is MIT.
+First to find the error and to publish a better transform: [Paul-G2](https://github.com/Paul-G2/VesuviusScrollAlignment), June 2024 ([report](https://paul-g2.github.io/VesuviusScrollAlignment/report.pdf)). Scans, transforms, surfaces and ink maps: Vesuvius Challenge open data, CC BY-NC 4.0. Ink reader: argus-v3-rot (sgoutteb), MIT. The corrected surfaces are derived from them and carry the same licence. The code is MIT.

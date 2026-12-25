@@ -40,7 +40,7 @@ def offset(M,c,F,G,n=64,R=32):
     return np.linalg.norm((np.array(i)-R))*FIX[1],float(z[i])
 if __name__=='__main__':
     T={'published':np.array(json.loads(get(S3+'transforms/20231107190228-to-20231117161658-r1/fit/transform.json'))['transformation_matrix'])}
-    if len(sys.argv)>1: T['repaired']=np.array(json.load(open(sys.argv[1]))['transformation_matrix'])
+    if len(sys.argv)>1: d=json.load(open(sys.argv[1])); T['repaired']=np.array(d.get('transformation_matrix') or d['params'],float)[:3]   # also reads the older format with 'params'
     n=int(sys.argv[2]) if len(sys.argv)>2 else 12; rng=np.random.default_rng(int(sys.argv[3]) if len(sys.argv)>3 else 2024); F,G=Arr(FIX[0]+'0'),Arr(MOV[0]+'1'); O=Arr(FIX[0]+'5'); ov=O.read([0]*3,O.shape)
     P=np.argwhere(ni.binary_erosion(ov>0,iterations=2)); R={k:[] for k in T}; done=0
     for z in np.linspace(*([float(v) for v in sys.argv[4:6]] or (.02,.98)),n):
